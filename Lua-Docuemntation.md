@@ -21,7 +21,7 @@ Generally called when a script wants to modify the properties of the panel it cr
 In this case, during the initialization of that script, it is given the index of the panel <br>
 and you can use that index to retrieve it again. 
 
-### `UIManager:setPanel(index)`
+### `UIManager:setPanel(panel, index)`
 #### Input:
 * Panel
 * Index
