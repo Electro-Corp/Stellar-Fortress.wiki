@@ -14,7 +14,7 @@ Stellar Fortress uses Lua for game scripting.
 #### Input:
 * Index of panel
 #### Returns:
-* A Panel
+* A Panel <br>
 Returns a panel from and index specified. <br>
 Generally called when a script wants to modify the properties of the panel it created. <br>
 In this case, during the initialization of that script, it is given the index of the panel <br>
