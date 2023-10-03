@@ -30,3 +30,19 @@ and you can use that index to retrieve it again.
 
 <br> Allows you to set an index to a panel. <br>
 Generally called after using `UIManager:getPanel` and modifying the returned panel <br>
+
+## Graphics
+### `Graphics:getMouseX()`
+#### Input:
+* None
+#### Returns:
+* Mouse X
+
+<br> Returns the current mouse X position 
+### `Graphics:getMouseY()`
+#### Input:
+* None
+#### Returns:
+* Mouse Y
+
+<br> Returns the current mouse Y position 
